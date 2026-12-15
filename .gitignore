@@ -1,0 +1,17 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+backend/.env
+backend/vector_index.json
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+*.log
