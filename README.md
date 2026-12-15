@@ -1,6 +1,6 @@
 # AI Agent for Academic Management System (Phase 1)
 
-**Student:** Anjo Joyan (Register No. `MG24103A4872`)  
+**Student:** 
 **Institution:** St. George's College Aruvithura — Dept. of Computer Applications (BCA)
 
 ## Implemented Architecture & AI Technologies
