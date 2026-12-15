@@ -1,4 +1,4 @@
-# AI Agent for Academic Management System (Phase 1)
+# AI Agent for Academic Management System
 
 **Student:** 
 **Institution:** St. George's College Aruvithura — Dept. of Computer Applications (BCA)
